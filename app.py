@@ -667,3 +667,9 @@ else:
 
 with st.sidebar.expander("What do these words mean?"):
     st.markdown(WORDS)
+st.markdown("""
+<style>
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+</style>
+""", unsafe_allow_html=True)
