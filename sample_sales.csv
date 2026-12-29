@@ -1,0 +1,36 @@
+Date,Region,Product,Salesperson,Amount
+2026-10-01,North,Laptop,Sam,7500
+2026-10-08, north ,Laptop,Sam,7500
+15/10/2026,North,Laptop,Sam,7500
+2026-10-28,North,Laptop,,7500
+2026-11-01,North,Laptop,Sam,6000
+2026-11-08, north ,Laptop,Sam,6000
+15/11/2026,North,Laptop,Sam,6000
+2026-11-28,North,Laptop,,6000
+2026-10-01,North,Phone,Sam,5000
+2026-10-08, north ,Phone,Sam,5000
+15/10/2026,North,Phone,Sam,5000
+2026-10-28,North,Phone,,5000
+2026-11-01,North,Phone,Sam,4500
+2026-11-08, north ,Phone,Sam,4500
+15/11/2026,North,Phone,Sam,4500
+2026-11-28,North,Phone,,4500
+2026-10-01,South,Laptop,Sam,6250
+2026-10-08, south ,Laptop,Sam,6250
+15/10/2026,South,Laptop,Sam,6250
+2026-10-28,South,Laptop,,6250
+2026-11-01,South,Laptop,Sam,5750
+2026-11-08, south ,Laptop,Sam,5750
+15/11/2026,South,Laptop,Sam,5750
+2026-11-28,South,Laptop,,5750
+2026-10-01,South,Phone,Sam,6250
+2026-10-08, south ,Phone,Sam,6250
+15/10/2026,South,Phone,Sam,6250
+2026-10-28,South,Phone,,6250
+2026-11-01,South,Phone,Sam,5750
+2026-11-08, south ,Phone,Sam,5750
+15/11/2026,South,Phone,Sam,5750
+2026-11-28,South,Phone,,5750
+2026-10-01,North,Laptop,Sam,7500
+2026-10-08, north ,Laptop,Sam,7500
+15/10/2026,North,Laptop,Sam,7500

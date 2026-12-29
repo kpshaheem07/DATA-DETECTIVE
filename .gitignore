@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.xlsx
+*.csv
+!sample_sales.csv
+.streamlit/secrets.toml
+!test_sales.csv
+!customers_test.csv
+!students_sample.csv
+!old_marks.csv
+!new_marks.csv
+!mistakes_sample.csv
+!customers_test.csv

@@ -1,0 +1,7 @@
+streamlit>=1.52
+pandas>=2.0
+openpyxl
+pytest
+requests
+reportlab
+pdfplumber
